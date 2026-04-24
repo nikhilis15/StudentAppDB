@@ -11,7 +11,7 @@ public class HelloServlet extends HttpServlet {
   out.println("<h1>Student Records</h1>");
   try{
    Class.forName("com.mysql.cj.jdbc.Driver");
-   Connection con=DriverManager.getConnection("jdbc:mysql://localhost:3306/studentdb","root","");
+   Connection con=DriverManager.getConnection("jdbc:mysql://localhost:3306/studentdb","studentuser","student123");
    Statement st=con.createStatement();
    ResultSet rs=st.executeQuery("select * from students");
    out.println("<table border='1'><tr><th>ID</th><th>Name</th><th>USN</th><th>Dept</th></tr>");
